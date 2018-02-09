@@ -46,68 +46,68 @@ The github repository for this plugin is at http://github.com/yegappan/grep
 
 The grep.vim plugin introduces the following Vim commands:
 
-:Grep          - Search for the specified pattern in the specified files
-:GrepAdd       - Same as ":Grep" but adds the results to the current results
-:Rgrep         - Run recursive grep
-:RgrepAdd      - Same as ":Rgrep" but adds the results to the current results
-:GrepBuffer    - Search for a pattern on all open buffers
-:GrepBufferAdd - Same as ":GrepBuffer" but adds the results to the current results
-:Bgrep         - Same as :GrepBuffer
-:BgrepAdd      - Same as :GrepBufferAdd
-:GrepArgs      - Search for a pattern on all the Vim argument filenames (:args)
-:GrepArgsAdd   - Same as ":GrepArgs" but adds the results to the current results
-:Fgrep         - Run fgrep
-:FgrepAdd      - Same as ":Fgrep" but adds the results to the current results
-:Rfgrep        - Run recursive fgrep
-:RfgrepAdd     - Same as ":Rfgrep" but adds the results to the current results
-:Egrep         - Run egrep
-:EgrepAdd      - Same as ":Egrep" but adds the results to the current results
-:Regrep        - Run recursive egrep
-:RegrepAdd     - Same as ":Regrep" but adds the results to the current results
-:Agrep         - Run agrep
-:AgrepAdd      - Same as ":Agrep" but adds the results to the current results
-:Ragrep        - Run recursive agrep
-:RagrepAdd     - Same as ":Ragrep" but adds the results to the current results
-:Ag            - Run the silver searcher (ag)
-:AgAdd         - Same as ":Ag" but adds the results to the current results
-:Ack           - Run ack
-:AckAdd        - Same as ":Ack" but adds the results to the current results
-:Rg            - Run ripgrep (rg)
-:RgAdd         - Same as ":Rg" but adds the results to the current results
+    :Grep          - Search for the specified pattern in the specified files
+    :GrepAdd       - Same as ":Grep" but adds the results to the current results
+    :Rgrep         - Run recursive grep
+    :RgrepAdd      - Same as ":Rgrep" but adds the results to the current results
+    :GrepBuffer    - Search for a pattern on all open buffers
+    :GrepBufferAdd - Same as ":GrepBuffer" but adds the results to the current results
+    :Bgrep         - Same as :GrepBuffer
+    :BgrepAdd      - Same as :GrepBufferAdd
+    :GrepArgs      - Search for a pattern on all the Vim argument filenames (:args)
+    :GrepArgsAdd   - Same as ":GrepArgs" but adds the results to the current results
+    :Fgrep         - Run fgrep
+    :FgrepAdd      - Same as ":Fgrep" but adds the results to the current results
+    :Rfgrep        - Run recursive fgrep
+    :RfgrepAdd     - Same as ":Rfgrep" but adds the results to the current results
+    :Egrep         - Run egrep
+    :EgrepAdd      - Same as ":Egrep" but adds the results to the current results
+    :Regrep        - Run recursive egrep
+    :RegrepAdd     - Same as ":Regrep" but adds the results to the current results
+    :Agrep         - Run agrep
+    :AgrepAdd      - Same as ":Agrep" but adds the results to the current results
+    :Ragrep        - Run recursive agrep
+    :RagrepAdd     - Same as ":Ragrep" but adds the results to the current results
+    :Ag            - Run the silver searcher (ag)
+    :AgAdd         - Same as ":Ag" but adds the results to the current results
+    :Ack           - Run ack
+    :AckAdd        - Same as ":Ack" but adds the results to the current results
+    :Rg            - Run ripgrep (rg)
+    :RgAdd         - Same as ":Rg" but adds the results to the current results
 
 The above commands can be invoked like this:
 
-   :Grep   [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Rgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Fgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Rfgrep [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Egrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Regrep [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Agrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Ragrep [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Ag [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Ack [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :Rg [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Grep   [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Rgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Fgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Rfgrep [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Egrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Regrep [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Agrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Ragrep [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Ag [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Ack [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :Rg [<grep_options>] [<search_pattern> [<file_name(s)>]]
 
-   :GrepAdd   [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :RgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :FgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :RfgrepAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :EgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :RegrepAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :AgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :RagrepAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :AgAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :AckAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
-   :RgAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :GrepAdd   [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :RgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :FgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :RfgrepAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :EgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :RegrepAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :AgrepAdd  [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :RagrepAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :AgAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :AckAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
+    :RgAdd [<grep_options>] [<search_pattern> [<file_name(s)>]]
 
-   :GrepBuffer [<grep_options>] [<search_pattern>]
-   :Bgrep [<grep_options>] [<search_pattern>]
-   :GrepArgs [<grep_options>] [<search_pattern>]
+    :GrepBuffer [<grep_options>] [<search_pattern>]
+    :Bgrep [<grep_options>] [<search_pattern>]
+    :GrepArgs [<grep_options>] [<search_pattern>]
 
-   :GrepBufferAdd [<grep_options>] [<search_pattern>]
-   :BgrepAdd [<grep_options>] [<search_pattern>]
-   :GrepArgsAdd [<grep_options>] [<search_pattern>]
+    :GrepBufferAdd [<grep_options>] [<search_pattern>]
+    :BgrepAdd [<grep_options>] [<search_pattern>]
+    :GrepArgsAdd [<grep_options>] [<search_pattern>]
 
 In the above commands, all the arguments are optional.
 
@@ -304,7 +304,7 @@ accept the '-0' argument, then you can change the Grep_Xargs_Options variable.
 For example, to use the '--null' xargs argument, you can use the following
 command:
 
-	:let Grep_Xargs_Options = '--null'
+      :let Grep_Xargs_Options = '--null'
 
 The Grep_Cygwin_Find variable should be set to 1, if you are using the find
 utility from the cygwin package. This setting is used to handle the difference
