@@ -349,7 +349,7 @@ synchronously or asynchronously. Depending on the Vim version, this variable
 is set automatically.  If you want to force Vim to run the grep commands
 synchronously, then you can set the 'Grep_Run_Async' variable to 1.
 
-5. License
+# 5. License
 Permission is hereby granted to use and distribute the grep plugin, with or
 without modifications, provided that this copyright notice is copied with it.
 Like anything else that's free, grep.vim is provided *as is* and comes with no
