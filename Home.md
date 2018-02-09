@@ -33,7 +33,7 @@ The silver searcher, ripgrep and ack utilities can search for a pattern
 recursively across directories without using any other additional utilities
 like find and xargs.
 
-The github repository for this plugin is at http://github.com/yegappan/grep
+The github repository for this plugin is at https://github.com/yegappan/grep
 
 # Installation
 
