@@ -56,44 +56,32 @@ The grep.vim plugin introduces the following Vim commands:
 :Rgrep         - Run recursive grep
 :RgrepAdd      - Same as ":Rgrep" but adds the results to the current results
 :GrepBuffer    - Search for a pattern on all open buffers
-:GrepBufferAdd - Same as ":GrepBuffer" but adds the results to the current
-                 results
+:GrepBufferAdd - Same as ":GrepBuffer" but adds the results to the current results
 :Bgrep         - Same as :GrepBuffer
 :BgrepAdd      - Same as :GrepBufferAdd
-:GrepArgs      - Search for a pattern on all the Vim argument 
-                 filenames (:args)
-:GrepArgsAdd   - Same as ":GrepArgs" but adds the results to the current
-                 results
+:GrepArgs      - Search for a pattern on all the Vim argument filenames (:args)
+:GrepArgsAdd   - Same as ":GrepArgs" but adds the results to the current results
 :Fgrep         - Run fgrep
-:FgrepAdd      - Same as ":Fgrep" but adds the results to the current
-                 results
+:FgrepAdd      - Same as ":Fgrep" but adds the results to the current results
 :Rfgrep        - Run recursive fgrep
-:RfgrepAdd     - Same as ":Rfgrep" but adds the results to the current
-                 results
+:RfgrepAdd     - Same as ":Rfgrep" but adds the results to the current results
 :Egrep         - Run egrep
-:EgrepAdd      - Same as ":Egrep" but adds the results to the current
-                 results
+:EgrepAdd      - Same as ":Egrep" but adds the results to the current results
 :Regrep        - Run recursive egrep
-:RegrepAdd     - Same as ":Regrep" but adds the results to the current
-                 results
+:RegrepAdd     - Same as ":Regrep" but adds the results to the current results
 :Agrep         - Run agrep
-:AgrepAdd      - Same as ":Agrep" but adds the results to the current
-                 results
+:AgrepAdd      - Same as ":Agrep" but adds the results to the current results
 :Ragrep        - Run recursive agrep
-:RagrepAdd     - Same as ":Ragrep" but adds the results to the current
-                 results
+:RagrepAdd     - Same as ":Ragrep" but adds the results to the current results
 :Ag            - Run the silver searcher (ag)
-:AgAdd         - Same as ":Ag" but adds the results to the current
-                 results
+:AgAdd         - Same as ":Ag" but adds the results to the current results
 :Ack           - Run ack
-:AckAdd        - Same as ":Ack" but adds the results to the current
-                 results
+:AckAdd        - Same as ":Ack" but adds the results to the current results
 :Rg            - Run ripgrep (rg)
-:RgAdd         - Same as ":Rg" but adds the results to the current
-                 results
+:RgAdd         - Same as ":Rg" but adds the results to the current results
 
 The above commands can be invoked like this:
-
+`
    :Grep   [<grep_options>] [<search_pattern> [<file_name(s)>]]
    :Rgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
    :Fgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
@@ -125,7 +113,7 @@ The above commands can be invoked like this:
    :GrepBufferAdd [<grep_options>] [<search_pattern>]
    :BgrepAdd [<grep_options>] [<search_pattern>]
    :GrepArgsAdd [<grep_options>] [<search_pattern>]
-
+`
 In the above commands, all the arguments are optional.
 
 You can specify grep options like -i (ignore case) or -w (search for a word)
