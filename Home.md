@@ -1,5 +1,5 @@
 
-# 1. Overview
+# Overview
 
 The grep plugin integrates the grep, fgrep, egrep, agrep, ag, ack and ripgrep
 tools with Vim and allows you to search for a pattern in one or more files and
@@ -35,14 +35,14 @@ like find and xargs.
 
 The github repository for this plugin is at http://github.com/yegappan/grep
 
-# 2. Installation
+# Installation
 
 1. Expand the grep.zip file to the $HOME/.vim/plugin or $HOME/vimfiles/plugin or $VIM/vimfiles/plugin directory.
 2. If the grep executables are not already present in one of the directories in the PATH environment variable, then set the Grep_Path and other _Path variables to point to the location of the grep utilities in the .vimrc file.
 3. Restart Vim.
 4. You can now use the ":Grep" and other commands to search for patterns in files.
 
-# 3. Usage
+# Usage
 
 The grep.vim plugin introduces the following Vim commands:
 
@@ -200,7 +200,7 @@ files are found, then it will take some time for Vim to load all the files
 into the buffer list. In the meantime, Vim will be slow to respond or may not
 respond to keystrokes.
 
-# 4. Configuration
+# Configuration
 
 By changing the following variables you can configure the behavior of this
 plugin. Set the following variables in your .vimrc file using the |:let|
@@ -332,7 +332,7 @@ synchronously or asynchronously. Depending on the Vim version, this variable
 is set automatically.  If you want to force Vim to run the grep commands
 synchronously, then you can set the 'Grep_Run_Async' variable to 1.
 
-# 5. License
+# License
 Permission is hereby granted to use and distribute the grep plugin, with or
 without modifications, provided that this copyright notice is copied with it.
 Like anything else that's free, grep.vim is provided *as is* and comes with no
