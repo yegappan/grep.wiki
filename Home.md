@@ -37,15 +37,10 @@ The github repository for this plugin is at http://github.com/yegappan/grep
 
 # 2. Installation
 
-1. Expand the grep.zip file to the $HOME/.vim/plugin or
-   $HOME/vimfiles/plugin or $VIM/vimfiles/plugin directory.
-2. If the grep executables are not already present in one of the directories
-   in the PATH environment variable, then set the Grep_Path and other _Path
-   variables to point to the location of the grep utilities in the .vimrc
-   file.
+1. Expand the grep.zip file to the $HOME/.vim/plugin or $HOME/vimfiles/plugin or $VIM/vimfiles/plugin directory.
+2. If the grep executables are not already present in one of the directories in the PATH environment variable, then set the Grep_Path and other _Path variables to point to the location of the grep utilities in the .vimrc file.
 3. Restart Vim.
-4. You can now use the ":Grep" and other commands to search for patterns in
-   files.
+4. You can now use the ":Grep" and other commands to search for patterns in files.
 
 # 3. Usage
 
@@ -81,7 +76,7 @@ The grep.vim plugin introduces the following Vim commands:
 :RgAdd         - Same as ":Rg" but adds the results to the current results
 
 The above commands can be invoked like this:
-`
+
    :Grep   [<grep_options>] [<search_pattern> [<file_name(s)>]]
    :Rgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
    :Fgrep  [<grep_options>] [<search_pattern> [<file_name(s)>]]
@@ -113,7 +108,7 @@ The above commands can be invoked like this:
    :GrepBufferAdd [<grep_options>] [<search_pattern>]
    :BgrepAdd [<grep_options>] [<search_pattern>]
    :GrepArgsAdd [<grep_options>] [<search_pattern>]
-`
+
 In the above commands, all the arguments are optional.
 
 You can specify grep options like -i (ignore case) or -w (search for a word)
