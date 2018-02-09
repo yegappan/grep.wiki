@@ -6,7 +6,7 @@ tools with Vim and allows you to search for a pattern in one or more files and
 jump to them.
 
 To use the this plugin with grep, you will need the grep, fgrep, egrep, agrep
-utilities. To recursive search for files using grep, you will need the find
+utilities. To recursively search for files using grep, you will need the find
 and xargs utilities. These tools are present in most of the Unix and MacOS
 installations.  For MS-Windows systems, you can download the GNU grep and find
 utilities from the following sites:
